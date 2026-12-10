@@ -1,0 +1,24 @@
+{
+  "name": "long-link-testing-remotion",
+  "version": "1.0.0",
+  "description": "Remotion recreation of the editorial collage motion graphic: '长链路测试 / SWE Marathon 长链路测试' with 3D metallic gears, monochrome hands, continuous vertical camera transition, and animated benchmark table.",
+  "private": false,
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "studio": "remotion studio src/index.ts",
+    "build": "remotion bundle src/index.ts",
+    "render": "remotion render src/index.ts LongLinkTesting out/long-link-testing.mp4 --codec=h264 --pixel-format=yuv420p",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.438",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.438",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.2"
+  }
+}
